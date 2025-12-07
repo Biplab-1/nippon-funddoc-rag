@@ -1,0 +1,13 @@
+question,expected_answer_keyword,scheme_file
+"What is the NAV computation rule in this scheme?","Market/Fair Value of Scheme","NipponIndia-Growth-Fund.pdf"
+"How is the NAV calculated for this scheme?","Number of Units Outstanding","NipponIndia-Growth-Fund.pdf"
+"What is the minimum application amount in this scheme?","Minimum Application Amount Rs 100","NipponIndia-Growth-Fund.pdf"
+"What is the minimum additional investment amount in this scheme?","Minimum Additional Investment Rs 100","NipponIndia-Growth-Fund.pdf"
+"What is the exit load structure in this scheme?","Exit Load 1 if redeemed or switched out on or before completion of 1 month","NipponIndia-Growth-Fund.pdf"
+"What is the product type of Nippon India Growth Mid Cap Fund?","Mid Cap Fund","NipponIndia-Growth-Mid-Cap-Fund-Jul-2025.pdf"
+"What is the benchmark index for Nippon India Growth Mid Cap Fund?","NIFTY Midcap 150 TRI","NipponIndia-Growth-Mid-Cap-Fund-Jul-2025.pdf"
+"What is the exit load for Nippon India Growth Mid Cap Fund?","Exit Load 1 if redeemed or switched out on or before completion of 1 month","NipponIndia-Growth-Mid-Cap-Fund-Jul-2025.pdf"
+"What is the minimum application amount for Nippon India Large Cap Fund?","Minimum Application Amount Rs 100","NipponIndia-Large-Cap-Fund-Presentation-Aug-2022.pdf"
+"What is the exit load for Nippon India Large Cap Fund?","Exit Load 1 if redeemed or switched out on or before completion of 7 days","NipponIndia-Large-Cap-Fund-Presentation-Aug-2022.pdf"
+"What is the investment objective of Nippon India Large Cap Fund?","long term capital appreciation","NipponIndia-Large-Cap-Fund-Presentation-Aug-2022.pdf"
+"What is the benchmark index of Nippon India Large Cap Fund?","BSE 100 TRI","NipponIndia-Large-Cap-Fund-Presentation-Aug-2022.pdf"

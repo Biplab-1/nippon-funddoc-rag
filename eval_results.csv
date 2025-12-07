@@ -1,0 +1,22 @@
+timestamp,question,scheme_file,expected_keyword,answer,is_correct,is_fallback
+2025-12-05T13:21:29.685332,What is the NAV computation rule in this scheme?,NipponIndia-Growth-Fund.pdf,Market/Fair Value of Scheme,"The Net Asset Value (NAV) of the Units will be determined daily or as prescribed by the Regulations. The NAV shall be calculated using the formula: 
+
+NAV = Market/Fair Value of Scheme’s Investments + Receivables + Accrued Income + Other Assets - Accrued Expenses - Payables - Other Liabilities / Number of Units Outstanding.
+
+The NAV will be computed up to four decimal places. Additionally, for investments in foreign securities, unrealized exchange gains/losses will be recognized on the day of valuation, while realized gains/losses will be recognized upon settlement of assets/liabilities.",True,False
+2025-12-05T13:21:32.541832,How is the NAV calculated for this scheme?,NipponIndia-Growth-Fund.pdf,Number of Units Outstanding,"The Net Asset Value (NAV) of the Units will be determined daily or as prescribed by the Regulations. The NAV shall be calculated in accordance with the following formula:
+
+NAV = Market/Fair Value of Scheme’s Investments + Receivables + Accrued Income + Other Assets - Accrued Expenses - Payables - Other Liabilities  
+Number of Units Outstanding
+
+The NAV will be computed up to four decimal places.",True,False
+2025-12-05T13:21:33.415436,What is the minimum application amount in this scheme?,NipponIndia-Growth-Fund.pdf,Minimum Application Amount Rs 100,The minimum application amount in this scheme is Rs 100 and in multiples of Re. 1 thereafter.,False,False
+2025-12-05T13:21:54.632439,What is the minimum additional investment amount in this scheme?,NipponIndia-Growth-Fund.pdf,Minimum Additional Investment Rs 100,Rs 100 and in multiples of Re. 1 thereafter,False,False
+2025-12-05T13:22:17.515278,What is the exit load structure in this scheme?,NipponIndia-Growth-Fund.pdf,Exit Load 1 if redeemed or switched out on or before completion of 1 month,"The exit load structure in this scheme is as follows: 1% if redeemed or switched out on or before completion of 1 month from the date of allotment of units. Nil, thereafter.",False,False
+2025-12-05T13:22:39.135657,What is the product type of Nippon India Growth Mid Cap Fund?,NipponIndia-Growth-Mid-Cap-Fund-Jul-2025.pdf,Mid Cap Fund,Nippon India Growth Mid Cap Fund is a mid cap fund.,True,False
+2025-12-05T13:23:02.738611,What is the benchmark index for Nippon India Growth Mid Cap Fund?,NipponIndia-Growth-Mid-Cap-Fund-Jul-2025.pdf,NIFTY Midcap 150 TRI,The benchmark index for Nippon India Growth Mid Cap Fund is NIFTY Midcap 150 TRI.,True,False
+2025-12-05T13:23:23.975538,What is the exit load for Nippon India Growth Mid Cap Fund?,NipponIndia-Growth-Mid-Cap-Fund-Jul-2025.pdf,Exit Load 1 if redeemed or switched out on or before completion of 1 month,Not found in scheme documents.,False,True
+2025-12-05T13:23:45.389516,What is the minimum application amount for Nippon India Large Cap Fund?,NipponIndia-Large-Cap-Fund-Presentation-Aug-2022.pdf,Minimum Application Amount Rs 100,Not found in scheme documents.,False,True
+2025-12-05T13:23:46.077129,What is the exit load for Nippon India Large Cap Fund?,NipponIndia-Large-Cap-Fund-Presentation-Aug-2022.pdf,Exit Load 1 if redeemed or switched out on or before completion of 7 days,Not found in scheme documents.,False,True
+2025-12-05T13:24:29.455122,What is the investment objective of Nippon India Large Cap Fund?,NipponIndia-Large-Cap-Fund-Presentation-Aug-2022.pdf,long term capital appreciation,"The primary investment objective of the scheme is to seek to generate long term capital appreciation by investing predominantly into equity and equity related instruments of large cap companies. The secondary objective is to generate consistent returns by investing in debt, money market securities, REITs and InvITs. However, there can be no assurance that the investment objective of the Scheme will be realized.",True,False
+2025-12-05T13:24:30.345495,What is the benchmark index of Nippon India Large Cap Fund?,NipponIndia-Large-Cap-Fund-Presentation-Aug-2022.pdf,BSE 100 TRI,Not found in scheme documents.,False,True

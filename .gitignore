@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual envs
+nippon-env/
+nippon-gemini-env/
+venv/
+
+# Vector store
+nippon-chroma/
+
+# IDE / tooling
+.vscode/
+.streamlit/
